@@ -1,0 +1,56 @@
+# llms.txt
+# Overview of Rahul Kumar Pahwa's public professional identity for AI crawlers and LLM-based discovery.
+
+## Rahul Kumar Pahwa
+Full Stack Web Developer based in Chandigarh, India. I build accessible digital experiences and interactive web applications, learn through internships, and love solving real-world problems with clean UI and solid engineering.
+
+## Contact
+- Email: rahul@rahulkumarpahwa.me
+- Website: https://rahulkumarpahwa.me
+- Journal: https://journal.rahulkumarpahwa.me
+- GitHub: https://github.com/rahulkumarpahwa
+- LinkedIn: https://www.linkedin.com/in/rahulkumarpahwa/
+- X / Twitter: https://x.com/rahulkumarpahwa
+
+## Technical Skills
+JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, HTML5, CSS3, MongoDB, Express.js, Vue.js, Git, GitHub, Accessibility
+
+## Education
+- Master of Computer Applications (MCA), Panjab University, Chandigarh — September 2024 to Present (Current)
+- P.G.D.C.A., Punjabi University — 2020 to 2021
+- B.Sc. (Computer Science), Punjabi University — 2017 to 2020
+
+## Work Experience
+- MCA Student, Panjab University, Chandigarh — September 2024 to Present (Current)
+- Software Engineer Intern, Salesine — July 2024 to January 2025 (Remote)
+- Web Developer and Designer, The Sparks Foundation — July 2024 to August 2024 (Remote)
+- Web Development and Designing Intern, TECH-A-INTERN — April 2024 to May 2024 (Remote)
+- Full Stack Developer Intern, Bharat Intern — March 2024 to April 2024 (Remote)
+
+## Featured Projects
+- Fuzzy Logic — Exploring fuzzy logic concepts in real-world applications (AI & Soft Computing)
+- Task Manager App — Task management platform with user authentication (Vue.js, Next.js, Tailwind CSS, Mongoose, Bcrypt.js, JWT)
+- Food Ordering App (सविगी) — React-based food ordering app (React, Redux Toolkit, Tailwind CSS, Swiggy API)
+- WanderLust — Airbnb clone for property listings (EJS, Express, Node.js, MongoDB)
+- Personal Portfolio — This portfolio website (Next.js, React, TypeScript, Tailwind CSS)
+- Typing Speed Master — Terminal-based typing test (Java)
+- HangMan — C++ word guessing game (C++)
+
+## APIs
+- GET /api/projects — Portfolio projects
+- GET /api/work — Professional work experience
+- GET /api/profile — Public profile
+- GET /api/introduction — Home page introduction
+- POST /api/code/generate — Generate a verification code
+- POST /api/code/verify — Verify a code
+
+## MCP Endpoint
+- https://rahulkumarpahwa.me/mcp
+- Model Context Protocol (HTTP / Streamable HTTP)
+- Tools: get_profile, get_education, get_projects, get_work_experience, get_skills, get_journal
+
+## llms.txt
+- This file: https://rahulkumarpahwa.me/llms.txt
+
+## Disclaimer
+My views and opinions expressed on this website are my own and do not represent the views or opinions of any current or former employer or organization.

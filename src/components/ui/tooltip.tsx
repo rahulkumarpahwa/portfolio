@@ -1,60 +1,65 @@
 'use client';
 
-import { cn } from '@/lib/utils';
-import * as TooltipPrimitive from '@radix-ui/react-tooltip';
 import * as React from 'react';
 
-function TooltipProvider({
-  delayDuration = 0,
-  ...props
-}: React.ComponentProps<typeof TooltipPrimitive.Provider>) {
-  return (
-    <TooltipPrimitive.Provider
-      data-slot="tooltip-provider"
-      delayDuration={delayDuration}
-      {...props}
-    />
-  );
+interface TooltipProps {
+  children: React.ReactNode;
+  label: string;
+  delay?: number;
 }
 
-function Tooltip({
-  ...props
-}: React.ComponentProps<typeof TooltipPrimitive.Root>) {
-  return (
-    <TooltipProvider>
-      <TooltipPrimitive.Root data-slot="tooltip" {...props} />
-    </TooltipProvider>
-  );
-}
+const Tooltip = React.forwardRef<HTMLDivElement, TooltipProps>(
+  function Tooltip({ children, label, delay = 150 }, ref) {
+    const [visible, setVisible] = React.useState(false);
+    const [timeoutId, setTimeoutId] = React.useState<ReturnType<typeof setTimeout> | null>(null);
+    const [placed, setPlaced] = React.useState<{ x: number; y: number }>({ x: 0, y: 0 });
 
-function TooltipTrigger({
-  ...props
-}: React.ComponentProps<typeof TooltipPrimitive.Trigger>) {
-  return <TooltipPrimitive.Trigger data-slot="tooltip-trigger" {...props} />;
-}
+    const show = () => {
+      if (timeoutId) clearTimeout(timeoutId);
+      const id = setTimeout(() => setVisible(true), delay);
+      setTimeoutId(id);
+    };
 
-function TooltipContent({
-  className,
-  sideOffset = 0,
-  children,
-  ...props
-}: React.ComponentProps<typeof TooltipPrimitive.Content>) {
-  return (
-    <TooltipPrimitive.Portal>
-      <TooltipPrimitive.Content
-        data-slot="tooltip-content"
-        sideOffset={sideOffset}
-        className={cn(
-          'bg-primary text-primary-foreground animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 z-50 w-fit origin-(--radix-tooltip-content-transform-origin) rounded-md px-3 py-1.5 text-xs text-balance',
-          className,
-        )}
-        {...props}
+    const hide = () => {
+      if (timeoutId) clearTimeout(timeoutId);
+      setVisible(false);
+    };
+
+    const handleMove = (e: React.MouseEvent) => {
+      setPlaced({ x: e.clientX + 12, y: e.clientY + 8 });
+    };
+
+    return (
+      <div
+        ref={ref as React.Ref<HTMLDivElement>}
+        onMouseEnter={show}
+        onMouseLeave={hide}
+        onFocus={show}
+        onBlur={hide}
+        onMouseMove={handleMove}
+        style={{ display: 'inline-block', position: 'relative' }}
       >
         {children}
-        <TooltipPrimitive.Arrow className="bg-primary fill-primary z-50 size-2.5 translate-y-[calc(-50%_-_2px)] rotate-45 rounded-[2px]" />
-      </TooltipPrimitive.Content>
-    </TooltipPrimitive.Portal>
-  );
-}
+        {visible && (
+          <span
+            role="tooltip"
+            id="tooltip"
+            style={{
+              position: 'absolute',
+              left: placed.x,
+              top: placed.y,
+              zIndex: 50,
+            }}
+            className="pointer-events-none z-50 px-2 py-1.5 text-xs font-medium text-white bg-[#1a1a1a] rounded-sm shadow-sm whitespace-nowrap"
+          >
+            {label}
+          </span>
+        )}
+      </div>
+    );
+  }
+);
 
-export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider };
+Tooltip.displayName = 'Tooltip';
+
+export { Tooltip };

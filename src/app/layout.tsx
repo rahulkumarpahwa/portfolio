@@ -1,45 +1,40 @@
-import UmamiAnalytics from '@/components/analytics/UmamiAnalytics';
-import ChatBubble from '@/components/common/ChatBubble';
-import Footer from '@/components/common/Footer';
-import Navbar from '@/components/common/Navbar';
-import OnekoCat from '@/components/common/OnekoCat';
-import { Quote } from '@/components/common/Quote';
-import { ThemeProvider } from '@/components/common/ThemeProviders';
-import { generateMetadata as getMetadata } from '@/config/Meta';
-import ReactLenis from 'lenis/react';
-import { ViewTransitions } from 'next-view-transitions';
-
+import type { Metadata } from 'next';
+import ThemeProvider from '@/components/layout/theme-provider';
+import { Header } from '@/components/navigation/header';
+import { Footer } from '@/components/layout/footer';
 import './globals.css';
 
-export const metadata = getMetadata('/');
+export const metadata: Metadata = {
+  title: 'Rahul Kumar Pahwa',
+  description: 'Personal portfolio of Rahul Kumar Pahwa — Full Stack Web Developer',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_URL || 'https://rahulkumarpahwa.me'),
+  authors: [{ name: 'Rahul Kumar Pahwa' }],
+  openGraph: {
+    title: 'Rahul Kumar Pahwa',
+    description: 'Personal portfolio of Rahul Kumar Pahwa — Full Stack Web Developer',
+    type: 'website',
+    url: 'https://rahulkumarpahwa.me',
+    siteName: 'Rahul Kumar Pahwa',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Rahul Kumar Pahwa',
+    description: 'Personal portfolio of Rahul Kumar Pahwa — Full Stack Web Developer',
+    creator: '@rahulkumarpahwa',
+  },
+  robots: { index: true, follow: true },
+};
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <ViewTransitions>
-      <html lang="en" suppressHydrationWarning>
-        <body className="font-hanken-grotesk antialiased">
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="system"
-            enableSystem
-            disableTransitionOnChange
-          >
-            <ReactLenis root>
-              <Navbar />
-              {children}
-              <OnekoCat />
-              <Quote />
-              <Footer />
-              <ChatBubble />
-              <UmamiAnalytics />
-            </ReactLenis>
-          </ThemeProvider>
-        </body>
-      </html>
-    </ViewTransitions>
+    <html lang="en" suppressHydrationWarning>
+      <body className="bg-background text-foreground antialiased">
+        <ThemeProvider defaultTheme="light">
+          <Header />
+          <main className="pt-16">{children}</main>
+          <Footer />
+        </ThemeProvider>
+      </body>
+    </html>
   );
 }

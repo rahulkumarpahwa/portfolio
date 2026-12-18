@@ -1,0 +1,48 @@
+{
+  "name": "Rahul Kumar Pahwa",
+  "title": "Full Stack Web Developer",
+  "biography": "I am a junior full stack developer focused on building accessible digital experiences. I build interactive web apps, learn through internships, and love solving real-world problems with clean UI and solid engineering.",
+  "location": "Chandigarh, India",
+  "email": "rahul@rahulkumarpahwa.me",
+  "website": "https://rahulkumarpahwa.me",
+  "journal": "https://journal.rahulkumarpahwa.me",
+  "social": {
+    "x": "https://x.com/rahulkumarpahwa",
+    "linkedin": "https://www.linkedin.com/in/rahulkumarpahwa/",
+    "github": "https://github.com/rahulkumarpahwa"
+  },
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Tailwind CSS",
+    "HTML5",
+    "CSS3",
+    "MongoDB",
+    "Express.js",
+    "Vue.js",
+    "Git",
+    "GitHub",
+    "Accessibility"
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "Panjab University, Chandigarh",
+      "years": "September 2024 - Present",
+      "current": true
+    },
+    {
+      "degree": "P.G.D.C.A.",
+      "institution": "Punjabi University",
+      "years": "2020 - 2021"
+    },
+    {
+      "degree": "B.Sc. (Computer Science)",
+      "institution": "Punjabi University",
+      "years": "2017 - 2020"
+    }
+  ]
+}

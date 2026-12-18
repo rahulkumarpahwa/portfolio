@@ -1,0 +1,17 @@
+{
+  "name": "Rahul Kumar Pahwa",
+  "title": "Full Stack Web Developer",
+  "introduction": "I build accessible digital experiences and interactive web applications. I learn through internships and love solving real-world problems with clean UI and solid engineering.",
+  "shortDescription": "Junior full stack developer focused on building accessible digital experiences.",
+  "currentInterests": [
+    "Accessible web experiences",
+    "Full stack development with Next.js and React",
+    "Editorial and minimal interface design",
+    "Open source contributions"
+  ],
+  "additionalInfo": {
+    "location": "Chandigarh, India",
+    "email": "rahul@rahulkumarpahwa.me",
+    "availableFor": "Internships and entry-level opportunities"
+  }
+}

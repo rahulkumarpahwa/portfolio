@@ -1,0 +1,88 @@
+{
+  "projects": [
+    {
+      "id": "fuzzy-logic",
+      "name": "Fuzzy Logic",
+      "shortDescription": "Exploring the concepts of fuzzy logic in real-world applications.",
+      "detailedDescription": "A project exploring fuzzy logic concepts applied to real-world decision-making systems, built with soft computing principles.",
+      "technologies": ["Python", "Fuzzy Logic", "Soft Computing"],
+      "category": "AI & Soft Computing",
+      "featured": true,
+      "displayOrder": 1,
+      "githubUrl": "https://github.com/rahulkumarpahwa/fuzzy-logic",
+      "liveUrl": "https://rahulkumarpahwa.me/projects/fuzzy-logic"
+    },
+    {
+      "id": "task-manager",
+      "name": "Task Manager App",
+      "shortDescription": "A task management platform with user authentication.",
+      "detailedDescription": "A task manager app platform using Vue.js as the frontend and Next.js as the backend, featuring completed and pending tasks, user login and signup, and REST API integration.",
+      "technologies": ["Vue.js", "Next.js", "Tailwind CSS", "Mongoose", "Bcrypt.js", "JWT"],
+      "category": "Full Stack",
+      "featured": true,
+      "displayOrder": 2,
+      "githubUrl": "https://github.com/rahulkumarpahwa",
+      "liveUrl": null
+    },
+    {
+      "id": "swiggy-app",
+      "name": "Food Ordering App (सविगी)",
+      "shortDescription": "A React-based food ordering application built as part of learning React.",
+      "detailedDescription": "A food ordering app with user-friendly interfaces, featuring cart management, Redux Toolkit for state management, and Swiggy API integration.",
+      "technologies": ["React", "React Redux", "Redux Toolkit", "React Router", "Tailwind CSS", "Swiggy API"],
+      "category": "React Projects",
+      "featured": false,
+      "displayOrder": 3,
+      "githubUrl": "https://github.com/rahulkumarpahwa",
+      "liveUrl": "https://the-swiggy-app.vercel.app/"
+    },
+    {
+      "id": "wanderlust",
+      "name": "WanderLust - Airbnb Clone",
+      "shortDescription": "A full-stack Airbnb clone for property listings and bookings.",
+      "detailedDescription": "A full-stack Airbnb clone featuring property listings, maps, images, and user comments, built with EJS and Express.",
+      "technologies": ["EJS", "Express", "Node.js", "MongoDB", "Bootstrap"],
+      "category": "Full Stack (EJS + Express)",
+      "featured": false,
+      "displayOrder": 4,
+      "githubUrl": "https://github.com/rahulkumarpahwa",
+      "liveUrl": "https://thewanderlust.onrender.com/listings"
+    },
+    {
+      "id": "portfolio-site",
+      "name": "Personal Portfolio",
+      "shortDescription": "A personal portfolio showcasing my journey and projects.",
+      "detailedDescription": "This personal portfolio website showcasing my work, projects, and professional journey.",
+      "technologies": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      "category": "Next.js",
+      "featured": false,
+      "displayOrder": 5,
+      "githubUrl": "https://github.com/rahulkumarpahwa",
+      "liveUrl": "https://rahulkumarpahwa.me"
+    },
+    {
+      "id": "typing-master",
+      "name": "Typing Speed Master",
+      "shortDescription": "A terminal-based typing test application.",
+      "detailedDescription": "A terminal-based typing speed test built in Java.",
+      "technologies": ["Java"],
+      "category": "Java Projects",
+      "featured": false,
+      "displayOrder": 6,
+      "githubUrl": "https://github.com/rahulkumarpahwa/java-projects",
+      "liveUrl": null
+    },
+    {
+      "id": "hangman",
+      "name": "HangMan - Word Guessing Game",
+      "shortDescription": "A C++ based word guessing game played in the terminal.",
+      "detailedDescription": "A C++ based word guessing game played in the terminal.",
+      "technologies": ["C++"],
+      "category": "Cpp Projects",
+      "featured": false,
+      "displayOrder": 7,
+      "githubUrl": "https://github.com/rahulkumarpahwa/cpp/tree/main/Hangman",
+      "liveUrl": null
+    }
+  ]
+}

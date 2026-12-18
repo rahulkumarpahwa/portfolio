@@ -1,0 +1,6 @@
+# https://rahulkumarpahwa.me/robots.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://rahulkumarpahwa.me/sitemap.xml

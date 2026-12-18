@@ -1,0 +1,101 @@
+{
+  "work": [
+    {
+      "id": "mca-student",
+      "company": "Panjab University, Chandigarh",
+      "position": "MCA Student",
+      "employmentType": "Education",
+      "startDate": "September 2024",
+      "endDate": "Present",
+      "location": "Chandigarh, India",
+      "description": "Accepted into the MCA 2024 program at the Department of Computer Science and Applications. Focused on strengthening foundations in software engineering, systems, and problem solving.",
+      "responsibilities": [
+        "Strengthening foundations in software engineering, systems, and problem solving",
+        "Coursework in data structures, algorithms, and database systems"
+      ],
+      "technologies": ["TypeScript", "React", "Next.js"],
+      "companyWebsite": "#",
+      "displayOrder": 1,
+      "isCurrent": true
+    },
+    {
+      "id": "salesine",
+      "company": "Salesine",
+      "position": "Software Engineer Intern",
+      "employmentType": "Internship",
+      "startDate": "July 2024",
+      "endDate": "January 2025",
+      "location": "Remote",
+      "description": "Contributed to the development of web applications using modern technologies. Designed and implemented scalable solutions, optimized front-end performance, and collaborated with cross-functional teams to improve user experience.",
+      "responsibilities": [
+        "Developed web applications using modern frontend technologies",
+        "Designed and implemented scalable solutions",
+        "Optimized front-end performance",
+        "Collaborated with cross-functional teams to improve user experience"
+      ],
+      "technologies": ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+      "companyWebsite": "https://salesine.com",
+      "displayOrder": 2,
+      "isCurrent": false
+    },
+    {
+      "id": "sparks-foundation",
+      "company": "The Sparks Foundation",
+      "position": "Web Developer and Designer",
+      "employmentType": "Internship",
+      "startDate": "July 2024",
+      "endDate": "August 2024",
+      "location": "Remote",
+      "description": "Focused on UI/UX and frontend development. Built interactive web pages, enhanced accessibility, and improved overall design responsiveness for better user engagement.",
+      "responsibilities": [
+        "Focused on UI/UX and frontend development",
+        "Built interactive web pages",
+        "Enhanced accessibility",
+        "Improved design responsiveness for better user engagement"
+      ],
+      "technologies": ["React", "JavaScript", "Figma"],
+      "companyWebsite": "https://thesparksfoundationsingapore.org/",
+      "displayOrder": 3,
+      "isCurrent": false
+    },
+    {
+      "id": "techaintern",
+      "company": "TECH-A-INTERN",
+      "position": "Web Development and Designing Intern",
+      "employmentType": "Internship",
+      "startDate": "April 2024",
+      "endDate": "May 2024",
+      "location": "Remote",
+      "description": "Enhanced skills in front-end and responsive web design. Developed user-friendly interfaces and optimized website performance across devices.",
+      "responsibilities": [
+        "Enhanced skills in front-end and responsive web design",
+        "Developed user-friendly interfaces",
+        "Optimized website performance across devices"
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "companyWebsite": "https://techaintern.com/",
+      "displayOrder": 4,
+      "isCurrent": false
+    },
+    {
+      "id": "bharat-intern",
+      "company": "Bharat Intern",
+      "position": "Full Stack Developer Intern",
+      "employmentType": "Internship",
+      "startDate": "March 2024",
+      "endDate": "April 2024",
+      "location": "Remote",
+      "description": "Worked on back-end and database management using MERN stack technologies. Created RESTful APIs, managed cloud-based databases, and integrated front-end and back-end components for seamless functionality.",
+      "responsibilities": [
+        "Worked on back-end and database management using MERN stack",
+        "Created RESTful APIs",
+        "Managed cloud-based databases",
+        "Integrated frontend and backend components"
+      ],
+      "technologies": ["Node.js", "Express.js", "MongoDB", "Postman"],
+      "companyWebsite": "#",
+      "displayOrder": 5,
+      "isCurrent": false
+    }
+  ]
+}

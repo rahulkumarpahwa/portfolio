@@ -1,27 +1,21 @@
-import Container from '@/components/common/Container';
-import About from '@/components/landing/About';
-import Blog from '@/components/landing/Blog';
-import CTA from '@/components/landing/CTA';
-import Experience from '@/components/landing/Experience';
-import Github from '@/components/landing/Github';
-import Hero from '@/components/landing/Hero';
-import Journey from '@/components/landing/Journey';
-import Work from '@/components/landing/Projects';
-import Setup from '@/components/landing/Setup';
-import React from 'react';
+import { Introduction } from '@/components/home/introduction';
+import { Education } from '@/components/home/education';
+import { VerificationVideo } from '@/components/video/verification-video';
+import { Projects } from '@/components/projects/projects';
+import { Work } from '@/components/work/work';
 
-export default function page() {
+export default function Home() {
   return (
-    <Container className="min-h-screen py-16">
-      <Hero />
-      <Experience />
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section id="home" className="mb-24">
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
+          <Introduction />
+          <VerificationVideo />
+        </div>
+      </section>
+      <Education />
       <Work />
-      <About />
-      <Github />
-      <Blog />
-      <CTA />
-      <Setup />
-      <Journey />
-    </Container>
+      <Projects />
+    </div>
   );
 }
