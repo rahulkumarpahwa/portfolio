@@ -1,9 +1,9 @@
-import { VerificationVideo } from '@/components/video/verification-video';
+import { ProtectedVideo } from '@/components/video/protected-video';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Generate Code — Verification',
-  description: 'Generate a verification code to unlock the introduction video.',
+  title: 'Video Verification — Rahul Kumar Pahwa',
+  description: 'Verify your identity to access portfolio videos.',
 };
 
 export default function GenerateCodePage() {
@@ -14,14 +14,17 @@ export default function GenerateCodePage() {
           ← Back to home
         </Link>
       </nav>
-      <h1 className="text-4xl font-serif mb-2">Generate Code</h1>
+      <h1 className="text-4xl font-serif mb-2">Video Verification</h1>
       <p className="text-lg text-[#1a1a1a]/60 mb-10 max-w-2xl">
-        Generate a verification code through the backend, then enter it to unlock the
-        introduction video on the home page. Codes expire after 10 minutes and are
-        single-use.
+        Verify your identity to access portfolio presentation videos. A verification
+        code will be sent to your email address.
       </p>
       <div className="max-w-[600px]">
-        <VerificationVideo src="/videos/intro.mp4" />
+        <ProtectedVideo
+          videoId="introduction"
+          title="Personal Introduction"
+          description="A brief personal introduction video."
+        />
       </div>
     </div>
   );

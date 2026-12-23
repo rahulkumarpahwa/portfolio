@@ -1,6 +1,6 @@
 import { Introduction } from '@/components/home/introduction';
 import { Education } from '@/components/home/education';
-import { VerificationVideo } from '@/components/video/verification-video';
+import { ProtectedVideo } from '@/components/video/protected-video';
 import { Projects } from '@/components/projects/projects';
 import { Work } from '@/components/work/work';
 
@@ -10,7 +10,11 @@ export default function Home() {
       <section id="home" className="mb-24">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <Introduction />
-          <VerificationVideo />
+          <ProtectedVideo
+            videoId="introduction"
+            title="Personal Introduction"
+            description="A brief personal introduction video."
+          />
         </div>
       </section>
       <Education />

@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 async function fetchProjects() {
   const res = await fetch(`${process.env.NEXT_PUBLIC_URL || 'http://localhost:3000'}/api/projects`, {
     cache: 'no-store',
@@ -36,48 +38,49 @@ export async function Projects() {
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {projects.map((project) => (
-          <article
-            key={project.id}
-            className="group rounded-lg border border-border p-6 hover:border-[#1a1a1a]/50 transition"
-          >
-            <div className="flex items-start justify-between mb-4">
-              <span className="text-xs font-mono text-[#1a1a1a]/40 uppercase tracking-wider">
-                {project.category}
-              </span>
-              {project.featured && (
-                <span className="text-xs font-medium text-[#1a1a1a] bg-[#eaeaea] px-2 py-0.5 rounded">Featured</span>
-              )}
-            </div>
-            <h3 className="text-lg font-semibold text-[#1a1a1a] mb-2 group-hover:underline">{project.name}</h3>
-            <p className="text-sm text-[#1a1a1a]/60 mb-4 line-clamp-2">{project.shortDescription}</p>
-            <div className="flex flex-wrap gap-2 mb-4">
-              {project.technologies.slice(0, 4).map((tech) => (
-                <span key={tech} className="px-2.5 py-1 rounded-md border border-border text-xs text-[#1a1a1a]/60 bg-[#f5f5f5]">
-                  {tech}
+          <Link key={project.id} href={`/projects/${project.id}`}>
+            <article
+              className="group rounded-lg border border-border p-6 hover:border-[#1a1a1a]/50 transition block"
+            >
+              <div className="flex items-start justify-between mb-4">
+                <span className="text-xs font-mono text-[#1a1a1a]/40 uppercase tracking-wider">
+                  {project.category}
                 </span>
-              ))}
-            </div>
-            <div className="flex items-center justify-between pt-4 border-t border-border">
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-[#1a1a1a]/70 hover:text-[#1a1a1a] flex items-center gap-1 underline"
-              >
-                GitHub
-              </a>
-              {project.liveUrl && (
+                {project.featured && (
+                  <span className="text-xs font-medium text-[#1a1a1a] bg-[#eaeaea] px-2 py-0.5 rounded">Featured</span>
+                )}
+              </div>
+              <h3 className="text-lg font-semibold text-[#1a1a1a] mb-2 group-hover:underline">{project.name}</h3>
+              <p className="text-sm text-[#1a1a1a]/60 mb-4 line-clamp-2">{project.shortDescription}</p>
+              <div className="flex flex-wrap gap-2 mb-4">
+                {project.technologies.slice(0, 4).map((tech) => (
+                  <span key={tech} className="px-2.5 py-1 rounded-md border border-border text-xs text-[#1a1a1a]/60 bg-[#f5f5f5]">
+                    {tech}
+                  </span>
+                ))}
+              </div>
+              <div className="flex items-center justify-between pt-4 border-t border-border">
                 <a
-                  href={project.liveUrl}
+                  href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-[#1a1a1a]/70 hover:text-[#1a1a1a] flex items-center gap-1 underline"
                 >
-                  Live
+                  GitHub
                 </a>
-              )}
-            </div>
-          </article>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[#1a1a1a]/70 hover:text-[#1a1a1a] flex items-center gap-1 underline"
+                  >
+                    Live
+                  </a>
+                )}
+              </div>
+            </article>
+          </Link>
         ))}
       </div>
     </section>
